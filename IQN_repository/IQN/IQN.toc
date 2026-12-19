@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: IQN - Intelligent Quest Navigator
+## Notes: Experimental Questie and TomTom route assistant
+## Version: 0.4.1-alpha
+## Dependencies: Questie, TomTom
+## SavedVariables: IQNSettings, IQNFeedback
+IQN.lua
