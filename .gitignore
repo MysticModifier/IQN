@@ -1,0 +1,30 @@
+# World of Warcraft private data
+WTF/
+SavedVariables/
+Logs/
+Cache/
+Screenshots/
+
+# Private development records
+IQN_Audit_Register.md
+diagnostics/
+backups/
+
+# Distribution archives
+*.zip
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.old
+*.log
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor configuration
+.vscode/
+.idea/
