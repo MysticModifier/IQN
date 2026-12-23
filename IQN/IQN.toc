@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: IQN - Intelligent Quest Navigator
+## Notes: Player-directed Questie and TomTom route assistant
+## Author: MysticModifier
+## Version: 0.5.0-beta-rc1
+## Dependencies: Questie, TomTom
+## SavedVariables: IQNSettings, IQNFeedback
+## SavedVariablesPerCharacter: IQNCharacterSettings
+IQN.lua
