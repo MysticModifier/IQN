@@ -1,4 +1,4 @@
-0.5.0-beta-rc1 — private release candidate
+0.5.0-beta — Beta
 - Prioritize observed newly completed quest turn-ins, respecting locks, skips, zone ranking and directional alignment.
 - Retain schema 2, feedback consent and existing artwork.
 - Correct installation, compatibility and privacy documentation.

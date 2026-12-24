@@ -1,3 +1,3 @@
-# RC1 testing
+# Beta testing
 
-Verify turn-in priority in Auto, aligned and conflicting directions, lock, zone restrictions and Next Quest; verify clean install, upgrade, manual feedback report and stability. Report client and dependency versions and any errors. Review reports before sharing.
+Report client and dependency versions, navigation settings, reproduction steps and errors. Gameplay testing concluded by owner decision after repeated positive sessions; some scenarios remain unverified. Review reports before sharing; do not post raw SavedVariables.

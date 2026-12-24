@@ -1,7 +1,7 @@
 -- IQN - Intelligent Quest Navigator | MysticModifier
 -- Copyright (c) 2026 MysticModifier. All rights reserved.
 -- Proprietary freeware for personal use; see LICENSE.txt.
-local VERSION = '0.5.0-beta-rc1'
+local VERSION = '0.5.0-beta'
 local frame = CreateFrame('Frame')
 local waypoint, lastKey, enabled
 local lastReport, lastMissing, lastUnresolved
